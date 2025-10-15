@@ -6,7 +6,6 @@ I'm a passionate developer who loves building cool projects and solving problems
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alijayy&layout=compact&theme=dark)
 
 # 🌟 About Me
-- 🔭 I’m currently working on [Perpustakaan Web](https://github.com/alijayy/perpus).
 - 🌱 I’m learning Mobile Development.
 - 💬 Ask me about web development!
 - 🎯 2025 Goals: Contribute to open-source projects and improve my skills in backend and frontend development.
