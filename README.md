@@ -7,8 +7,8 @@ I'm a passionate developer who loves building cool projects and solving problems
 
 # 🌟 About Me
 - 🔭 I’m currently working on [Perpustakaan Web](https://github.com/alijayy/perpus).
-- 🌱 I’m learning **React** and **Django**.
-- 💬 Ask me about web development, and Python!
+- 🌱 I’m learning Mobile Development.
+- 💬 Ask me about web development!
 - 🎯 2025 Goals: Contribute to open-source projects and improve my skills in backend and frontend development.
 
 # 🛠️ Skills
