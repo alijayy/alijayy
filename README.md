@@ -1,10 +1,6 @@
-# Hi, I'm [Name] 👋
+# Hi, I'm [Ali Zainal Abidin Zaky] 👋
 
-[Role or what you study] interested in [area].
-[One sentence about what you like building or what you're looking for.]
-
-- 🔭 Working on: [current project]
-- 🌱 Learning: [skill]
+[Software Engineer] interested in [Web and Mobile App].
 
 ## Tools
 
