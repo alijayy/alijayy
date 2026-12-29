@@ -27,15 +27,15 @@ Building clean, scalable applications. Currently open to **SWE roles, internship
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=alijayyy&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&stroke=30363D"
+      srcset="https://streak-stats.demolab.com?user=alijayy&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&stroke=30363D"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://streak-stats.demolab.com?user=alijayyy&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76&stroke=D0D7DE"
+      srcset="https://streak-stats.demolab.com?user=alijayy&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76&stroke=D0D7DE"
     />
     <img
       alt="GitHub Streak"
-      src="https://streak-stats.demolab.com?user=alijayyy&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&stroke=30363D"
+      src="https://streak-stats.demolab.com?user=alijayy&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&stroke=30363D"
     />
   </picture>
 </p>
