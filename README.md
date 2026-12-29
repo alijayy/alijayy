@@ -13,8 +13,8 @@ Building clean, scalable applications. Currently open to **SWE roles, internship
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,cpp,nextjs,supabase&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,cpp,nextjs,supabase&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Ccpp%2Cnextjs%2Csupabase&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Ccpp%2Cnextjs%2Csupabase&theme=light" />
     <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,cpp,nextjs,supabase&theme=dark" />
   </picture>
 </p>
@@ -50,4 +50,4 @@ Building clean, scalable applications. Currently open to **SWE roles, internship
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/alijayyy) · [Portfolio](\https://portofoliojay.netlify.app/) · [Email](mailto:alizaky08@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/alijayy) · [Portfolio](https://portofoliojay.netlify.app/) · [Email](mailto:alizaky08@gmail.com)
