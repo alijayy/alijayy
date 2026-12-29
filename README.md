@@ -1,33 +1,22 @@
-# Hi there 👋, I'm Ali!
-I'm a passionate developer who loves building cool projects and solving problems with code.
+# Hi, I'm [Name] 👋
 
-## 📊 GitHub Stats
-![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=alijayy&show_icons=true&theme=radical&include_all_commits=true&count_private=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alijayy&layout=compact&theme=dark)
+[Role or what you study] interested in [area].
+[One sentence about what you like building or what you're looking for.]
 
-# 🌟 About Me
-- 🌱 I’m learning Mobile Development.
-- 💬 Ask me about web development!
-- 🎯 2025 Goals: Contribute to open-source projects and improve my skills in backend and frontend development.
+- 🔭 Working on: [current project]
+- 🌱 Learning: [skill]
 
-# 🛠️ Skills
-- **Programming Languages:**  
-  ![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white&style=for-the-badge)
-  ![C++](https://img.shields.io/badge/-C++-00599C?logo=c%2B%2B&logoColor=white&style=for-the-badge)
-  ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)  
+## Tools
 
-- **Web Development:**  
-  ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
-  ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge)
-  ![React.js](https://img.shields.io/badge/-React.js-61DAFB?logo=react&logoColor=black&style=for-the-badge)  
+[(https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)] · [(https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+] · [(https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)] · [Framework] · [Tool]
 
+## Activity
 
-- **Tools:** 
-  ![Git](https://img.shields.io/badge/-Git-lightgrey) ![VSCode](https://img.shields.io/badge/-VSCode-blue)
+![GitHub streak](https://streak-stats.demolab.com/?user=alijayy&hide_border=true)
 
-<!--# 📂 Featured Projects
-- [Awesome Project](https://github.com/alijayy/awesome-project): A project that solves X problem.
-- [Another Cool Repo](https://github.com/alijayy/cool-repo): Experimenting with new technologies.
--->
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=alijayy&theme=minimal&hide_border=true)
 
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alijayy/) · [Portfolio](https://portofoliojay.netlify.app/) · [Email](alizaky08@gmail.com)
